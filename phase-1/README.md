@@ -54,5 +54,3 @@ My contributions to this phase included:
 
 - AnyLogistix
 - Microsoft Excel
-- Supply Chain Network Design
-- Facility Location Analysis
