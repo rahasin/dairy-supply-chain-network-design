@@ -43,8 +43,6 @@ Further project developments and analyses will be documented in this section.
 
 - AnyLogistix
 - Microsoft Excel
-- Supply Chain Network Design
-- Facility Location Analysis
 - Simulation-Based Scenario Analysis
 
 ## Individual Contributions
