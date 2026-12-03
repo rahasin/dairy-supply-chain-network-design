@@ -6,11 +6,11 @@ An AnyLogistix-based supply chain network design and analysis project developed 
 
 This project focuses on designing and analyzing a multi-echelon dairy supply chain network. It investigates distribution network configurations, facility locations, transportation policies, operational costs, and supply chain performance through simulation-based scenario analysis.
 
-The project consists of three phases, progressively expanding the scope of the supply chain network.
+The project consists of two phases, progressively expanding the scope of the supply chain network.
 
 ## Project Phases
 
-### Phase 1 – Domestic Distribution Network Design
+### [Phase 1 – Domestic Distribution Network Design](phase-1/)
 
 The first phase addresses the design of a domestic distribution network for a dairy company serving 30 major cities across Iran over a 45-day planning horizon.
 
@@ -24,7 +24,7 @@ Key activities:
 - Evaluating distribution center locations and product flows.
 - Investigating the addition of advanced distribution centers.
 
-### Phase 2 – Supply Chain Expansion and Operational Analysis
+### [Phase 2 – Supply Chain Expansion and Operational Analysis](phase-2/)
 
 The second phase extends the network by incorporating production facilities and advanced distribution centers in Iran and Azerbaijan, creating a cross-border supply chain network.
 
@@ -35,30 +35,28 @@ Key activities:
 - Analyzing total supply chain costs and revenue distribution across products.
 - Investigating an alternative production configuration by excluding a production facility and evaluating the resulting operational and financial performance.
 
-### Phase 3 – To Be Added
-
-Further project developments and analyses will be documented in this section.
-
 ## Tools and Technologies
 
 - AnyLogistix
 - Microsoft Excel
+- Supply Chain Network Design
+- Facility Location Analysis
 - Simulation-Based Scenario Analysis
 
 ## Individual Contributions
 
-My contributions included:
+My contributions to this group project included:
+
 - Entering network data, parameters, and supply chain relationships into AnyLogistix.
 - Executing simulation scenarios and extracting software outputs.
 - Conducting the economic comparison of distribution strategies and demand coverage analysis in Phase 1.
 - Analyzing supply chain costs and product revenues in Phase 2.
-- Executing and analyzing the additional production-facility scenario in Phase 2.
+- Executing and analyzing the additional production-facility scenario in Phase 2 (Question 6).
 
 ## Repository Structure
 
-- `phase-1/`: Domestic distribution network design, models, and analytical results.
+- `phase-1/`: Domestic distribution network design, AnyLogistix models, and analytical results.
 - `phase-2/`: Cross-border supply chain expansion, simulation scenarios, and analytical results.
-- `phase-3/`: To be added.
 
 ## Academic Context
 
