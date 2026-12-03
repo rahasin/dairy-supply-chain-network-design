@@ -18,6 +18,16 @@ Two distribution network strategies are evaluated:
 1. Establishing eight distribution centers across the country.
 2. Establishing distribution centers such that every demand location is within a 200 km radius of at least one distribution center.
 
+## Network Visualization
+
+### Strategy 1 – Eight Distribution Centers
+
+![Strategy 1 Network](images/strategy-1-network.png)
+
+### Strategy 2 – 200 km Demand Coverage
+
+![Strategy 2 Network](images/strategy-2-network.png)
+
 ## 3. Methodology
 
 The supply chain network was configured and analyzed using AnyLogistix.
