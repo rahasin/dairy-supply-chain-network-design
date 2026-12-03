@@ -50,7 +50,26 @@ My contributions to this phase included:
 - Conducting the economic comparison of the two strategies.
 - Analyzing demand coverage at different distances from distribution centers.
 
-## 6. Tools
+## 6. Key Findings
+
+The economic evaluation of the two distribution strategies resulted in the following findings:
+
+| Metric | Strategy 1 | Strategy 2 |
+|---|---:|---:|
+| Transportation Cost | 45,461,039.89 | 21,179,483.14 |
+| Distribution Center Establishment Cost | 16,000,000 | 20,000,000 |
+| Total Cost | 61,461,039.89 | 41,179,483.14 |
+| Demand Coverage within 200 km | 77.91% | 100% |
+
+The second strategy achieved approximately 32.9% lower total cost compared to the first strategy, while providing full demand coverage within a 200 km distance threshold.
+
+Although the second strategy required higher distribution center establishment costs, its lower transportation costs resulted in a lower overall network cost.
+
+These findings highlight the importance of jointly evaluating facility establishment costs, transportation costs, and demand coverage when designing distribution networks.
+
+*Note: Cost values are reported in the original model units.*
+
+## 7. Tools
 
 - AnyLogistix
 - Microsoft Excel
