@@ -1,0 +1,58 @@
+# Phase 1 – Domestic Dairy Distribution Network Design
+
+## 1. Project Overview
+
+The first phase focuses on designing and evaluating a domestic distribution network for a dairy company aiming to supply three processed dairy products to 30 major cities across Iran over a 45-day planning horizon.
+
+The network design considers alternative distribution center configurations and evaluates their economic performance and demand coverage.
+
+## 2. Problem Description
+
+The project considers three products:
+- Milk
+- Breakfast cheese
+- Low-fat yogurt
+
+Two distribution network strategies are evaluated:
+
+1. Establishing eight distribution centers across the country.
+2. Establishing distribution centers such that every demand location is within a 200 km radius of at least one distribution center.
+
+## 3. Methodology
+
+The supply chain network was configured and analyzed using AnyLogistix.
+
+The analysis involved:
+- Entering demand locations and product demand parameters.
+- Configuring the distribution network and facility locations.
+- Modeling the two alternative distribution strategies.
+- Executing the corresponding scenarios and extracting their outputs.
+- Evaluating transportation and facility establishment costs.
+- Analyzing demand coverage at different distances from distribution centers.
+
+## 4. Analysis and Deliverables
+
+The phase includes:
+- Economic comparison of the two distribution strategies.
+- Demand coverage analysis at different distance thresholds.
+- Distribution center location analysis.
+- Product flow analysis between distribution centers and demand locations.
+- Investigation of advanced distribution center locations.
+
+Detailed analytical calculations and software outputs are provided in the `results/` and `models/` directories.
+
+## 5. Individual Contributions
+
+My contributions to this phase included:
+- Entering network data, demand parameters, and supply chain relationships into AnyLogistix.
+- Configuring and executing the alternative distribution strategy scenarios.
+- Extracting the corresponding software outputs.
+- Conducting the economic comparison of the two strategies.
+- Analyzing demand coverage at different distances from distribution centers.
+
+## 6. Tools
+
+- AnyLogistix
+- Microsoft Excel
+- Supply Chain Network Design
+- Facility Location Analysis
